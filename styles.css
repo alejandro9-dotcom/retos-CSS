@@ -1,0 +1,32 @@
+nav {
+  color: white;
+  background: rgb(62, 62, 62);
+}
+
+.titulo {
+    font-size: 40px;
+}
+
+.inicio,
+.acerca,
+.servicios,
+.contacto {
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+ul {
+  list-style: none;
+}
+
+
+.titulo {
+    text-align: center;
+}
+
+ul {
+    display:flex;
+    text-align: center;
+    align-items:flex-end
+}
