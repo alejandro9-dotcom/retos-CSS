@@ -1,9 +1,11 @@
 section {
 background-color:rgb(72, 70, 70);
-height: 175px;
+height: 150px;
 justify-content: center;
 align-items: center;
 display: flex;
+position: relative;
+
 }
 
 h1 {
@@ -15,21 +17,23 @@ body{
 }
 
 nav {
-    justify-content: center;
+    position: absolute;
+    left: 38%;
+    bottom: 12px;
+    gap: 20px;
     display: flex;
-    gap: 30px;
-   
+    font-size: 13px;
 }
 
 .contacto, .inicio, .acerca, .servicios {
     color: white;
     text-decoration: none;
+    
 }
 
 .titulo {
     text-align: center;
     color: white;
-
 }
 
 header, main, p {
