@@ -38,6 +38,11 @@ nav {
 
 header, main, p {
     font-size: 18px;
+    padding-inline: 50px;
 }
 
+
+.parrafo {
+    padding-left: 0px;
+}
 
