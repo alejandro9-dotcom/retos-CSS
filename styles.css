@@ -1,7 +1,9 @@
 section {
 background-color:rgb(72, 70, 70);
-padding-bottom: 50px;
-
+height: 175px;
+justify-content: center;
+align-items: center;
+display: flex;
 }
 
 h1 {
@@ -16,6 +18,7 @@ nav {
     justify-content: center;
     display: flex;
     gap: 30px;
+   
 }
 
 .contacto, .inicio, .acerca, .servicios {
@@ -26,4 +29,11 @@ nav {
 .titulo {
     text-align: center;
     color: white;
+
 }
+
+header, main, p {
+    font-size: 18px;
+}
+
+
