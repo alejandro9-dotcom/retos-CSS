@@ -1,0 +1,46 @@
+header {
+    background-color: rgb(100, 10, 10);
+    height: 100px;
+     justify-content: center;
+     align-items:center;
+     display: flex;
+     
+}
+
+body {
+    margin: 0px;
+}
+
+
+h1 {
+    color: white;
+    margin: 0px;
+     font-family: "Oswald", sans-serif;
+     font-weight: 500;
+    
+   
+}
+h2 {
+    margin: 0px;
+     font-family: "Oswald", sans-serif;
+     font-weight: 500;
+}
+
+main, aside, footer {
+    margin-inline: 20px;
+}
+
+p {
+    white-space: pre
+}
+
+.small {
+    justify-content: center;
+     align-items:center; 
+     display: flex;
+     background-color: black;
+     color: white;
+}
+
+
+
