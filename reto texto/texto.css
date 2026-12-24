@@ -6,6 +6,9 @@ header {
      display: flex;
      
 }
+p {
+    background-color: white;
+}
 
 body {
     margin: 0px;
